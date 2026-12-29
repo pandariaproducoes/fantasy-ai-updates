@@ -1,6 +1,6 @@
 {
-  "version": "4.9 beta",
-  "versionCode": 40,
-  "apkUrl": "https://github.com/pandariaproducoes/fantasy-ai-updates/releases/download/v4.9-beta/Fantasy.ai.4.9.beta.APK",
-  "notes": "Atualização automática pronta: o endereço oficial já vem embutido, sem configurar nada."
+  "version": "4.10 beta",
+  "versionCode": 41,
+  "apkUrl": "https://github.com/pandariaproducoes/fantasy-ai-updates/releases/download/v4.10-beta/Fantasy.ai.4.10.beta.APK",
+  "notes": "Sem a seção Artes, layout em menu suspenso e inventário organizado com busca e filtros."
 }
